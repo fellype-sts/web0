@@ -44,7 +44,9 @@ main > section + section {
 /* header */
 
 header {
-  border-bottom: 1px solid #ccc;
+  color: #fff;
+  background: #174b3a;
+  border-bottom: 1px solid #123b2e;
   padding: 12px 16px;
   display: flex;
   justify-content: space-between;
@@ -56,6 +58,11 @@ header {
   font-weight: bold;
   font-size: 20px;
   text-decoration: none;
+}
+
+header a,
+footer a {
+  color: inherit;
 }
 
 /* menu hamburguer só com CSS (checkbox escondido) */
@@ -92,7 +99,9 @@ nav a {
 /* footer */
 
 footer {
-  border-top: 1px solid #ccc;
+  color: #fff;
+  background: #174b3a;
+  border-top: 1px solid #123b2e;
   padding: 16px;
   text-align: center;
   margin-top: 32px;
